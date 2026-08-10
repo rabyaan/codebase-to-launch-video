@@ -1,0 +1,26 @@
+{
+  "name": "product-video",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Deterministic launch-video composition template. Run npm install in the copied workspace and keep the generated lockfile to reduce render drift.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:16x9": "remotion render Launch16x9 exports/launch-16x9.mp4",
+    "render:9x16": "remotion render LaunchVertical exports/launch-vertical-9x16.mp4",
+    "render:1x1": "remotion render LaunchSquare exports/launch-square-1x1.mp4",
+    "render:short": "remotion render DemoShort exports/demo-short.mp4",
+    "render:loop": "remotion render HeroLoop exports/hero-loop.webm --codec=vp9",
+    "still": "remotion still",
+    "compositions": "remotion compositions"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.4"
+  }
+}

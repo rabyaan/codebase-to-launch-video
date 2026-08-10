@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Generated video/media
+*.mp4
+*.webm
+*.gif
+
+# Build / coverage
+dist/
+build/
+coverage/
+
+# OS/editor
+.DS_Store
+Thumbs.db
